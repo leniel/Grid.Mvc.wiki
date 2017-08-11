@@ -18,21 +18,23 @@ Columns.Add(o => o.Employees.LastName)
                 .Titled("Employee")
                 .RenderValueAs(o => o.Employees.FirstName + " " + o.Employees.LastName)
 ````
-Not connected columns
+## Not connected columns
 
 Sometimes you need to add column, that renders some content, but don't have a base model property (for sorting, filtering). In this case you need to use empty contructor of Add method to create column:
 ````cs
 Columns.Add().RenderValueAs(model => "Item " + model.Id);
 ````
 When you create not connected column - you must specify RenderValueAs method to specify which content will be render in this column. Also sorting and filtering will not works in this columns.
-Hidden columns
+
+## Hidden columns
 
 By default all columns adding to the grid are visible. If you want, that column not displaying in the grid view - specify that in the Add method:
 ````cs
 Columns.Add(o => o.Id, true);
 ````
 In this case you will not see this column, but you can get values at the client side (javascript). Note: you can't sort hidden columns.
-Sorting
+
+## Sorting
 
 If you want to enable sorting of your column - just call Sortable(true) method of added column:
 ````cs
@@ -49,7 +51,8 @@ Columns.Add(o => o.OrderDate)
                 .Sortable(true)
                 .SortInitialDirection(GridSortDirection.Descending);
 ````
-Auto generating columns
+
+## Auto generating columns
 
 This feature of Grid.Mvc provides functionality to automatically creates columns from public properties of your model class.
 
