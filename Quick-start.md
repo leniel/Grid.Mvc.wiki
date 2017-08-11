@@ -3,15 +3,15 @@ Quick start with Grid.Mvc
 To start displaying Grid you need to retrieve the collection of Model items in your project, for example:
 
 Your model class:
-
-````public class Foo
+````cs
+public class Foo
 {
 	public string Title {get; set;}
 	public string Description {get;set;}
 }
-````
+```` 
 Now, imagine that you have a controller action which retrieve a strongly-typed collection of Model property and pass it to the View:
-````
+````cs
 public ActionResult Index()
 {
         var items = fooRepository.GetAll();
@@ -24,11 +24,14 @@ To render GridMvc - you can use Html helper extension.
 
 First, reference GridMvc.Html namespace in the view:
 
-````@using GridMvc.Html````
+````cs
+@using GridMvc.Html
+````
 
 Render Grid.Mvc on the page:
 
-````@using GridMvc.Html
+````cs
+@using GridMvc.Html
 @Html.Grid(Model).Columns(columns =>
            {
                  columns.Add(foo => foo.Title).Titled("Custom column title").SetWidth(110);
@@ -37,7 +40,8 @@ Render Grid.Mvc on the page:
 ````
 By default, this html helper method render "_Grid.cshtml" partial view in your Views/Shared folder. If you want to render other view - specify his name in 'viewName' parameter, like this:
 
-````@using GridMvc.Html
+````cs
+@using GridMvc.Html
 
 @Html.Grid(Model,"_MyCustomGrid").Columns(columns =>
           {
