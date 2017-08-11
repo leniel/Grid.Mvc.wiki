@@ -4,18 +4,18 @@ Grid.Mvc - is a component that allows you easy construction of HTML tables for d
 
 ## Documentation
 
-[Installation](https://github.com/leniel/Grid.Mvc/wiki/Installation)
-Quick start
-Paging
-Custom columns
-Data annotations
-Client side (javascript)
-Filtering
-Creating custom filter widget
-Setup initial column filtering
-Multipile grids on the page
-Localization
-Download languages
+1. [Installation](https://github.com/leniel/Grid.Mvc/wiki/Installation)
+1. [Quick start](https://github.com/leniel/Grid.Mvc/wiki/Installation)
+1. [Paging]
+1. [Custom columns](https://github.com/leniel/Grid.Mvc/wiki/Installation)
+1. [Data annotations]
+1. [Client side (javascript)]
+1. [Filtering](https://github.com/leniel/Grid.Mvc/wiki/filtering)
+1. [Creating custom filter widget]
+1. [Setup initial column filtering]
+1. [Multipile grids on the page]
+1. [Localization]
+1. [Download languages]
 
 ## How to:
 
