@@ -1,4 +1,3 @@
-Quick start with Grid.Mvc
 
 To start displaying Grid you need to retrieve the collection of Model items in your project, for example:
 
@@ -54,9 +53,9 @@ For more documentation about column options, please see: Custom columns.
 In the last step you need to ensure, that Grid.Mvc stylesheet and scripts registred in your page. Grid.Mvc scripts uses jQuery to provide client side functionality. You need register them too.
 
 In your _Layout.cshtml file:
-
+```html
 <script src="@Url.Content("~/Scripts/jquery.min.js")" type="text/javascript"> </script>
 <link href="@Url.Content("~/Content/Gridmvc.css")" rel="stylesheet" type="text/css" />
 <script src="@Url.Content("~/Scripts/gridmvc.min.js")" type="text/javascript"> </script>
-
+```
 If your project has own table styles you can use them. By default Grid.Mvc builds layout compatible with Bootstrap 3 css framework - http://getbootstrap.com/
