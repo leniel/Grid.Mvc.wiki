@@ -4,7 +4,7 @@ Grid.Mvc - is a component that allows you easy construction of HTML tables for d
 
 ## Documentation
 
-Installation
+[Installation](https://github.com/leniel/Grid.Mvc/wiki/Installation)
 Quick start
 Paging
 Custom columns
