@@ -23,7 +23,7 @@ Also supports nullable types of this list.
 
 To build more user friendly interface Grid.Mvc has different filter widget for this types.
 TextFitlerWidget - provides filter interface for text columns (System.String). This means that if your column has text data - Grid.Mvc render specific filter interface:
-string.png
+
 NumberFilterWidget - provides filter interface for number columns (System.Int32, System.Decimal etc.)
 number.png
 BooleanFilterWidget - provides filter interface for boolean columns (System.Boolean):
