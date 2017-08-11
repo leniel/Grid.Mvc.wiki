@@ -1,12 +1,12 @@
 Filtering
 
 Since Grid.Mvc 2.0 you can enable filtering option for your columns. To enable this functionality use Filterable method:
-
+````cs
        Columns.Add(o => o.Customers.CompanyName)
                 .Titled("Company Name")
                 .Filterable(true)
                 .Width(220);
-
+````
 After that you can filter this column. 
 Grid.Mvc support several types of columns (specified in Add method):
 1. System.String
