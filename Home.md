@@ -23,4 +23,3 @@ Render button, checkbox etc in the grid cell
 Custom grid properties initialization
 Creating ajax pager
 Migrate from Grid.Mvc 2.x to Grid.Mvc 3.x
-Last edited Sep 26, 2013 at 4:44 AM by Bukharin, version 21
