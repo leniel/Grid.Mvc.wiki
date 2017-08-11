@@ -9,15 +9,15 @@ Since Grid.Mvc 2.0 you can enable filtering option for your columns. To enable t
 
 After that you can filter this column. 
 Grid.Mvc support several types of columns (specified in Add method):
-System.String
-System.Int32
-System.Int64
-System.Boolean
-System.DateTime
-System.Decimal
-System.Byte
-System.Double
-System.Single
+1. System.String
+1. System.Int32
+1. System.Int64
+1. System.Boolean
+1. System.DateTime
+1. System.Decimal
+1. System.Byte
+1. System.Double
+1. System.Single
 
 Also supports nullable types of this list.
 
